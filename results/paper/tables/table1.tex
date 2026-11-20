@@ -1,0 +1,12 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Dataset statistics and experimental settings. Deletion ratios are calculated relative to the total training-edge count. Homogeneous graphs employ CitationFull variants. Final embedding dimensions are uniformly set to 64 across all domains.}\label{tab:datasets}
+\small\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrl@{}}
+\toprule
+Dataset & Nodes & Features & Training & Validation & Test & Predictor / relations \\
+\midrule
+CoraFull & 19,793 & 8,710 & 57,079 & 3,171 & 3,171 & GCN, GAT \\
+DBLP & 17,716 & 1,639 & 47,581 & 2,643 & 2,643 & GCN, GAT \\
+WN18RR & 40,943 & 128 (learned) & 86,835 & 3,034 & 3,134 & RGCN / 11 base, 22 message \\
+\bottomrule\end{tabular*}\end{table*}

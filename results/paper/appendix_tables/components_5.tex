@@ -1,0 +1,23 @@
+\begin{minipage}{\textwidth}
+\centering
+\setlength{\abovecaptionskip}{3pt}
+\fontsize{8.3}{8.85}\selectfont
+\renewcommand{\arraystretch}{0.89}
+\setlength{\tabcolsep}{1.25pt}
+\captionof{table}{WN18RR/RGCN at 2.5\% deletion (three seeds).}\label{tab:b5}
+\begin{tabular}{@{}lcccc@{\hspace{5pt}}cccc@{}}
+\toprule
+& \multicolumn{4}{c}{$\mathrm{Ed}_{\mathrm{IN}}$} & \multicolumn{4}{c}{$\mathrm{Ed}_{\mathrm{OUT}}$} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Method & DT-AUC & Df-AUC & DT-AUP & Df-AUP & DT-AUC & Df-AUC & DT-AUP & Df-AUP \\
+\midrule
+\textbf{BCER-MR} & $0.7199\pm0.0043$ & $0.9302\pm0.0023$ & $0.7427\pm0.0084$ & $0.9513\pm0.0014$ & $0.7242\pm0.0035$ & $0.9259\pm0.0055$ & $0.7473\pm0.0084$ & $0.9451\pm0.0027$ \\
+GNNDelete & $0.7178\pm0.0057$ & $0.8584\pm0.0071$ & $0.7420\pm0.0077$ & $0.8677\pm0.0076$ & $0.7182\pm0.0077$ & $0.8591\pm0.0121$ & $0.7405\pm0.0108$ & $0.8737\pm0.0065$ \\
+SCGU & $0.7209\pm0.0040$ & $0.8610\pm0.0067$ & $0.7444\pm0.0077$ & $0.8689\pm0.0082$ & $0.7242\pm0.0037$ & $0.8674\pm0.0094$ & $0.7476\pm0.0088$ & $0.8803\pm0.0030$ \\
+UtU & $0.7233\pm0.0046$ & $0.8632\pm0.0043$ & $0.7480\pm0.0067$ & $0.8709\pm0.0066$ & $0.7227\pm0.0052$ & $0.8668\pm0.0081$ & $0.7457\pm0.0087$ & $0.8799\pm0.0017$ \\
+D2D & $0.4960\pm0.0010$ & $0.5000\pm0.0047$ & $0.4980\pm0.0005$ & $0.5000\pm0.0024$ & $0.4976\pm0.0113$ & $0.4964\pm0.0201$ & $0.4989\pm0.0055$ & $0.4985\pm0.0099$ \\
+GradAscent & $0.5266\pm0.0056$ & $0.5029\pm0.0154$ & $0.5228\pm0.0040$ & $0.5374\pm0.0077$ & $0.5338\pm0.0100$ & $0.3773\pm0.0096$ & $0.5275\pm0.0052$ & $0.4539\pm0.0024$ \\
+Retrain & $0.7239\pm0.0064$ & $0.8888\pm0.0088$ & $0.7566\pm0.0039$ & $0.8704\pm0.0095$ & $0.7265\pm0.0066$ & $0.9261\pm0.0033$ & $0.7552\pm0.0042$ & $0.9159\pm0.0029$ \\
+\bottomrule
+\end{tabular}
+\end{minipage}

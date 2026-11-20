@@ -1,0 +1,20 @@
+\begin{minipage}{\textwidth}
+\centering
+\fontsize{8.6}{10.0}\selectfont
+\renewcommand{\arraystretch}{1.07}
+\setlength{\tabcolsep}{2.6pt}
+\captionof{table}{Sensitivity to negative-reference quantile $q$. Values are means $\pm$ sample SD; attainment is the share of requested scores at or below the soft threshold.}\label{tab:d-thresholds}
+\begin{tabular}{@{}llccccr@{}}
+\toprule
+Mode & $q$ & J-AUC & J-AUP & DT-AUC & Df-AUC & Attainment (\%) \\
+\midrule
+M & 0.80 & 0.98179 $\pm$ 0.00078 & 0.98218 $\pm$ 0.00134 & 0.96383 $\pm$ 0.00162 & 0.99975 $\pm$ 0.00007 & 1.08 $\pm$ 0.12 \\
+M & 0.90 & 0.98074 $\pm$ 0.00083 & 0.98176 $\pm$ 0.00131 & 0.96500 $\pm$ 0.00158 & 0.99649 $\pm$ 0.00060 & 2.16 $\pm$ 0.21 \\
+M & 0.95 & 0.97199 $\pm$ 0.00146 & 0.97713 $\pm$ 0.00144 & 0.96599 $\pm$ 0.00154 & 0.97800 $\pm$ 0.00228 & 4.04 $\pm$ 0.38 \\
+\midrule
+MR & 0.80 & 0.83729 $\pm$ 0.00388 & 0.85509 $\pm$ 0.00569 & 0.72421 $\pm$ 0.00353 & 0.95037 $\pm$ 0.00506 & 30.25 $\pm$ 1.16 \\
+MR & 0.90 & 0.82504 $\pm$ 0.00418 & 0.84622 $\pm$ 0.00549 & 0.72417 $\pm$ 0.00353 & 0.92591 $\pm$ 0.00555 & 45.01 $\pm$ 0.82 \\
+MR & 0.95 & 0.81237 $\pm$ 0.00457 & 0.83632 $\pm$ 0.00535 & 0.72414 $\pm$ 0.00355 & 0.90059 $\pm$ 0.00633 & 59.85 $\pm$ 1.68 \\
+\bottomrule
+\end{tabular}
+\end{minipage}

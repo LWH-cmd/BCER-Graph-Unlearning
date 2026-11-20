@@ -1,0 +1,13 @@
+\begin{table}[!t]
+\centering
+\caption{Objective-component ablation on CoraFull/GCN/\(\mathrm{Ed}_{\mathrm{IN}}\)/2.5\%. Values report mean \(\pm\) sample SD across five seeds.}\label{tab:ablation}
+\fontsize{9}{10.5}\selectfont\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llcc@{}}\toprule
+Mode & Objective & J-AUC & J-AUP \\\midrule
+BCER-Z & Full & $0.9812\,{\scriptstyle\pm}\,0.0008$ & $0.9817\,{\scriptstyle\pm}\,0.0014$ \\
+BCER-Z & Without $\mathcal L_R$ & $0.9788\,{\scriptstyle\pm}\,0.0009$ & $0.9792\,{\scriptstyle\pm}\,0.0015$ \\
+BCER-Z & Without $\mathcal L_E$ & $0.9814\,{\scriptstyle\pm}\,0.0008$ & $0.9819\,{\scriptstyle\pm}\,0.0013$ \\
+BCER-M & Full & $0.9807\,{\scriptstyle\pm}\,0.0008$ & $0.9818\,{\scriptstyle\pm}\,0.0013$ \\
+BCER-M & Without $\mathcal L_R$ & $0.9774\,{\scriptstyle\pm}\,0.0007$ & $0.9792\,{\scriptstyle\pm}\,0.0013$ \\
+BCER-M & Without $\mathcal L_E$ & $0.9814\,{\scriptstyle\pm}\,0.0008$ & $0.9822\,{\scriptstyle\pm}\,0.0013$ \\
+\bottomrule\end{tabular*}\end{table}

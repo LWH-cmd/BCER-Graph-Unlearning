@@ -1,0 +1,16 @@
+﻿Method,Role,Domain,EntersMethodRanking,EntersBestComparatorPool
+BCER-Z,proposed,homogeneous,True,False
+BCER-M,proposed,homogeneous,True,False
+BCER-MR,proposed,relational,True,False
+GNNDelete,baseline,both,True,True
+SCGU,baseline,both,True,True
+INPO-S,baseline,homogeneous,True,True
+GIF,baseline,homogeneous,True,True
+UtU,baseline,both,True,True
+D2D,baseline,both,True,True
+GradAscent,baseline,both,True,True
+Original,reference,homogeneous,False,True
+Retrain,reference,both,False,True
+GraphEditor,reference,homogeneous,False,False
+GNNDelete-Matched-P2,auxiliary,homogeneous,False,False
+GNNDelete-P2,auxiliary,relational,False,False

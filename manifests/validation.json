@@ -1,0 +1,19 @@
+{
+  "main_performance_rows_regenerated": 564,
+  "archived_score_replay_cells": 3,
+  "selected_checkpoint_and_single_update_checks": {
+    "cora__gat__ed_in__2.5__seed42__bcer-m": {
+      "selected_checkpoint_max_abs_error": 3.665169734379248e-07,
+      "one_update_smoke": true
+    },
+    "cora__gcn__ed_out__2.5__seed42__bcer-z": {
+      "selected_checkpoint_max_abs_error": 1.2864416865099315e-08,
+      "one_update_smoke": true
+    },
+    "wn18rr__rgcn__ed_in__2.5__seed42__bcer-mr": {
+      "selected_checkpoint_max_abs_error": 1.9362640124587216e-07,
+      "one_update_smoke": true
+    }
+  },
+  "complete_formal_training_rerun": false
+}

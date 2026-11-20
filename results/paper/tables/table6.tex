@@ -1,0 +1,13 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Endpoint state and retained-edge coverage. Values represent equal-weight means of setting-group averages within each respective domain and ratio. The trainable state accounts exclusively for 64 scalars per unique endpoint, excluding the frozen encoder backbone and the full representation cache.}\label{tab:state}
+\small\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}\toprule
+Domain & Ratio & Groups & Node coverage & Trainable scalars & Incident retained fraction \\\midrule
+Homogeneous & 0.5\% & 8 & 2.66\% & 31,994 & 12.39\% \\
+Homogeneous & 2.5\% & 8 & 11.56\% & 139,110 & 39.99\% \\
+Homogeneous & 5.0\% & 8 & 20.21\% & 243,280 & 56.76\% \\
+Relational & 0.5\% & 2 & 2.01\% & 52,768 & 9.12\% \\
+Relational & 2.5\% & 2 & 8.90\% & 233,088 & 25.79\% \\
+Relational & 5.0\% & 2 & 15.77\% & 413,131 & 36.13\% \\
+\bottomrule\end{tabular*}\end{table*}

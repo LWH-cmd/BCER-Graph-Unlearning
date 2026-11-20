@@ -1,0 +1,4 @@
+* -text
+results/** -whitespace
+docs/licenses/** -whitespace
+docs/*.bib -whitespace

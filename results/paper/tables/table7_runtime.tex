@@ -1,0 +1,28 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Trainable parameter counts and recorded update runtimes for CoraFull/GCN and WN18RR/RGCN under the \(\mathrm{Ed}_{\mathrm{IN}}\)/2.5\% deletion configuration. BCER execution times encompass optimization and scheduled validation overhead, excluding preparation phases; competing methods adhere to their originally reported update pipelines~\cite{r26}. Reported values represent mean \(\pm\) sample SD, where dashes denote unavailable entries. Full retraining (\textsc{Retrain}) is included as a runtime reference.}
+\label{tab:runtime}
+\fontsize{8.1}{9.7}\selectfont
+\setlength{\tabcolsep}{4.8pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{GCN} & \multicolumn{2}{c}{RGCN} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Method & Trainable parameters & Time (s) & Trainable parameters & Time (s) \\
+\midrule
+BCER-Z (ours) & $147{,}904\pm899$ & $30.53\pm0.37$ & -- & -- \\
+BCER-M (ours) & $147{,}904\pm899$ & $30.36\pm0.62$ & -- & -- \\
+BCER-MR (ours) & -- & -- & $240{,}085\pm1{,}242$ & $89.39\pm6.05$ \\
+\addlinespace[1pt]
+GNNDelete & $20{,}480$ & $101.94\pm0.62$ & $20{,}480$ & $90.67\pm2.97$ \\
+SCGU & $6{,}144$ & $65.55\pm0.40$ & $58{,}368$ & $100.38\pm2.59$ \\
+INPO-S & $20{,}480$ & $5.55\pm0.18$ & -- & -- \\
+GIF & $1{,}123{,}264$ & $123.51\pm0.23$ & -- & -- \\
+UtU & $0$ & $0.25\pm0.01$ & $0$ & $1.22\pm0.05$ \\
+D2D & $1{,}123{,}264$ & $0.10\pm0.01$ & $5{,}806{,}848$ & $9.23\pm0.22$ \\
+GradAscent & $1{,}123{,}264$ & $27.04\pm1.25$ & -- & $19.18\pm0.75$ \\
+\midrule
+Retrain (reference) & $1{,}123{,}264$ & $214.45\pm5.31$ & $5{,}806{,}848$ & $2029.15\pm43.63$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}

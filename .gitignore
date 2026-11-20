@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+.cache/
+data/raw/
+data/processed/
+inputs/
+outputs/

@@ -1,0 +1,5 @@
+{
+  "Z": {"updates": 3000, "validation_every": 100, "learning_rate": 0.0003, "lambda_r": 1, "lambda_e": 0.2},
+  "M": {"updates": 3000, "validation_every": 100, "learning_rate": 0.0003, "lambda_r": 1, "lambda_e": 0.2, "q": 0.9},
+  "MR": {"updates": 4800, "validation_every": 64, "learning_rate": 0.0003, "lambda_r": 1, "lambda_e": 0.2, "q": 0.9}
+}
