@@ -15,5 +15,6 @@
       "one_update_smoke": true
     }
   },
-  "complete_formal_training_rerun": false
+  "complete_formal_training_rerun": false,
+  "selected_residuals_loaded_and_validated": 258
 }

@@ -4974,7 +4974,13 @@
       "DT_AUP": 0.9676366256362339,
       "Df_AUP": 0.9977223255084321,
       "J_AUP": 0.9826794755723329
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed13_3685ba70d9.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed13/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "67049acb022b3fae8c3fd17f35129f75cd6a82b46a6ed9b0a1e533c29efbad64",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__0.5__seed13__bcer-z": {
     "dataset": "cora",
@@ -4991,7 +4997,12 @@
       "DT_AUP": 0.9672576876889354,
       "Df_AUP": 0.9999917648276444,
       "J_AUP": 0.9836247262582899
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed13_3685ba70d9.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed13/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "732fad55bb42e524544dcff9e1670b02d9e631b95219bb8ddbeaae2f9192242e",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__0.5__seed21__bcer-m": {
     "dataset": "cora",
@@ -5008,7 +5019,13 @@
       "DT_AUP": 0.972769353544699,
       "Df_AUP": 0.9983920665057262,
       "J_AUP": 0.9855807100252125
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed21_5f0143a83b.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed21/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "c656589e67030d7014632a3c2c07d6e20d7a0dbd6d1fe0ce20d035c5e06507ac",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__0.5__seed21__bcer-z": {
     "dataset": "cora",
@@ -5025,7 +5042,12 @@
       "DT_AUP": 0.9725449142990563,
       "Df_AUP": 0.9999967111587242,
       "J_AUP": 0.9862708127288903
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed21_5f0143a83b.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed21/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "d587ad47cc42fa6559dfbcdbc472b39ceba7847f42aa5bbd64fc2fa0c0c70cd8",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__0.5__seed42__bcer-m": {
     "dataset": "cora",
@@ -5042,7 +5064,13 @@
       "DT_AUP": 0.9661143446217213,
       "Df_AUP": 0.998552079966766,
       "J_AUP": 0.9823332122942436
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed42_0b995836d5.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed42/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "07a2f5352be6ae69cee131f8d4b54499c54841d60409063ad1050f03248459bb",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__0.5__seed42__bcer-z": {
     "dataset": "cora",
@@ -5059,7 +5087,12 @@
       "DT_AUP": 0.9657808119944178,
       "Df_AUP": 0.9999897179697591,
       "J_AUP": 0.9828852649820885
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed42_0b995836d5.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed42/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "ae26a8757e6408922d56fa0a8c6eb4f992d09845530530da0ed9e82e7ba39033",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__0.5__seed87__bcer-m": {
     "dataset": "cora",
@@ -5076,7 +5109,13 @@
       "DT_AUP": 0.9685815948464215,
       "Df_AUP": 0.9986124316766148,
       "J_AUP": 0.9835970132615182
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed87_ac68477e92.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed87/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "97f4a3824b25b80d5494a640d7b6b8677a02011d7ceefd575d2f2ff56b4b3efe",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__0.5__seed87__bcer-z": {
     "dataset": "cora",
@@ -5093,7 +5132,12 @@
       "DT_AUP": 0.9681847264452111,
       "Df_AUP": 0.9999955142050171,
       "J_AUP": 0.9840901203251141
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed87_ac68477e92.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed87/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "6cebabca633e64b32d067a11a26e9fd87e605335e5cb921f821ebe65c88579d6",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__0.5__seed100__bcer-m": {
     "dataset": "cora",
@@ -5110,7 +5154,13 @@
       "DT_AUP": 0.9671593689094771,
       "Df_AUP": 0.9984024638673029,
       "J_AUP": 0.98278091638839
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed100_8d9d75ed68.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed100/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "748dea10f017fb7a957ffd9436e2b48d07337f88364fdf9b1623984b69d70fb0",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__0.5__seed100__bcer-z": {
     "dataset": "cora",
@@ -5127,7 +5177,12 @@
       "DT_AUP": 0.9668787905889543,
       "Df_AUP": 0.9999888663476241,
       "J_AUP": 0.9834338284682892
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed100_8d9d75ed68.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed100/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "ae69fa59445faec211eab59389f0283ce13e246b8e4e453b918886c5c1454275",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__2.5__seed13__bcer-m": {
     "dataset": "cora",
@@ -5144,7 +5199,13 @@
       "DT_AUP": 0.9638899039367912,
       "Df_AUP": 0.9974863662882207,
       "J_AUP": 0.980688135112506
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed13_3685ba70d9.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed13/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "7c3d957a292a3d6a5f890074b514c51d91b23ca1351f0506f1d803a08345f6ce",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__2.5__seed13__bcer-z": {
     "dataset": "cora",
@@ -5161,7 +5222,12 @@
       "DT_AUP": 0.9613326441389605,
       "Df_AUP": 0.9999798372165921,
       "J_AUP": 0.9806562406777763
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed13_3685ba70d9.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed13/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "6a327f71a2ac6aed22382d18bb3373eaa5d9ddc66b7434bad12feb2a30293bf1",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__2.5__seed21__bcer-m": {
     "dataset": "cora",
@@ -5178,7 +5244,13 @@
       "DT_AUP": 0.9697535172238341,
       "Df_AUP": 0.997772630434061,
       "J_AUP": 0.9837630738289476
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed21_5f0143a83b.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed21/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "bce0d27449a41b44851b0993f54acc7a067af13022e6f36ee16942cfeb5dc582",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__2.5__seed21__bcer-z": {
     "dataset": "cora",
@@ -5195,7 +5267,12 @@
       "DT_AUP": 0.9679175162411354,
       "Df_AUP": 0.9999131497189353,
       "J_AUP": 0.9839153329800354
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed21_5f0143a83b.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed21/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "8d0b115c7c96a1d33607be7c55558c0814c5dab4ef33bb064753443fa8a7bca7",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__2.5__seed42__bcer-m": {
     "dataset": "cora",
@@ -5212,7 +5289,12 @@
       "DT_AUP": 0.9634295648320096,
       "Df_AUP": 0.9983646965526204,
       "J_AUP": 0.980897130692315
-    }
+    },
+    "metadata_source": "isolated_experiments/bcer_phase2_trivial_objective_controls_cora_gcn_edin2p5_seed42/results/control_results.json",
+    "metadata_sha256": "52a65fa2d9eb48fcc34d4a22c99d1e200b5367d9b68130e602edfb1f64a0acdf",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__2.5__seed42__bcer-z": {
     "dataset": "cora",
@@ -5229,7 +5311,11 @@
       "DT_AUP": 0.9614553026985663,
       "Df_AUP": 0.9999809280398055,
       "J_AUP": 0.980718115369186
-    }
+    },
+    "metadata_source": "isolated_experiments/bcer_phase2_trivial_objective_controls_cora_gcn_edin2p5_seed42/results/control_results.json",
+    "metadata_sha256": "52a65fa2d9eb48fcc34d4a22c99d1e200b5367d9b68130e602edfb1f64a0acdf",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__2.5__seed87__bcer-m": {
     "dataset": "cora",
@@ -5246,7 +5332,13 @@
       "DT_AUP": 0.9666948846447059,
       "Df_AUP": 0.998161946101397,
       "J_AUP": 0.9824284153730514
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed87_ac68477e92.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed87/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "d33e13fd745be22fc97f99637a43e5be3d77d95413705886a535e0199278bd89",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__2.5__seed87__bcer-z": {
     "dataset": "cora",
@@ -5263,7 +5355,12 @@
       "DT_AUP": 0.9644825024852303,
       "Df_AUP": 0.9999554588485225,
       "J_AUP": 0.9822189806668764
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed87_ac68477e92.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed87/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "3766da5a2c9041b8fe3d928f963822e51c5bc0bc5e447f669344f6468dbd8983",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__2.5__seed100__bcer-m": {
     "dataset": "cora",
@@ -5280,7 +5377,13 @@
       "DT_AUP": 0.9640308712204706,
       "Df_AUP": 0.9980492636862179,
       "J_AUP": 0.9810400674533443
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed100_8d9d75ed68.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed100/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "d0e8ff91e9a769fece2c65f68f122e8d2d3836f5ab3bfc39e309a3c095477568",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__2.5__seed100__bcer-z": {
     "dataset": "cora",
@@ -5297,7 +5400,12 @@
       "DT_AUP": 0.9621626361961361,
       "Df_AUP": 0.9999609146879455,
       "J_AUP": 0.9810617754420408
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed100_8d9d75ed68.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed100/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "481b4477a9bcf4063460f1233333834014132e747407346bbce4634e1cafb186",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__5__seed13__bcer-m": {
     "dataset": "cora",
@@ -5314,7 +5422,13 @@
       "DT_AUP": 0.9620477514011228,
       "Df_AUP": 0.9973938686589319,
       "J_AUP": 0.9797208100300273
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed13_3685ba70d9.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed13/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "4a945763e8d71f9b9af2783b154902a05ac6ea6ff8a2af4b04e0c263058c4785",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed13__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed13__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__5__seed13__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__5__seed13__bcer-z": {
     "dataset": "cora",
@@ -5331,7 +5445,12 @@
       "DT_AUP": 0.9578241813333601,
       "Df_AUP": 0.9999269796205131,
       "J_AUP": 0.9788755804769367
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed13_3685ba70d9.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed13/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "a862db8754f2ab6a3d625d86a3aa087fbea939d530f22e75e58e9339ff7c70df",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed13__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed13__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__5__seed21__bcer-m": {
     "dataset": "cora",
@@ -5348,7 +5467,13 @@
       "DT_AUP": 0.9691111629025604,
       "Df_AUP": 0.9978184676587065,
       "J_AUP": 0.9834648152806335
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed21_5f0143a83b.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed21/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "a3250ab1a549fd0604cf6d8407348d26ab9a9af1011b45cca27ffe569199d62e",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed21__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed21__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__5__seed21__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__5__seed21__bcer-z": {
     "dataset": "cora",
@@ -5365,7 +5490,12 @@
       "DT_AUP": 0.9663893784865883,
       "Df_AUP": 0.9999217701276727,
       "J_AUP": 0.9831555743071305
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed21_5f0143a83b.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed21/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "8f2a37ae90873af4ebe67e40bdaf31440624ef5d8e6ae8546cafae2c57403e51",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed21__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed21__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__5__seed42__bcer-m": {
     "dataset": "cora",
@@ -5382,7 +5512,13 @@
       "DT_AUP": 0.9613559909572063,
       "Df_AUP": 0.9981599945247372,
       "J_AUP": 0.9797579927409718
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed42_0b995836d5.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed42/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "872b4c17cbd2df6a5eb37ee07e1928d412e150870342a604a4bd1e8b15d9179c",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed42__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed42__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__5__seed42__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__5__seed42__bcer-z": {
     "dataset": "cora",
@@ -5399,7 +5535,12 @@
       "DT_AUP": 0.9574124678757563,
       "Df_AUP": 0.9999518813514351,
       "J_AUP": 0.9786821746135956
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed42_0b995836d5.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed42/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "54a331527b2caac92ac57ca68815f093f059c5fe9fc6186940b897c85ba53644",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed42__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed42__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__5__seed87__bcer-m": {
     "dataset": "cora",
@@ -5416,7 +5557,13 @@
       "DT_AUP": 0.9627650692499466,
       "Df_AUP": 0.9981525348513494,
       "J_AUP": 0.980458802050648
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed87_ac68477e92.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed87/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "23c3c51139a247dfbc8fbb88bdb252d1b98f2a944b78f27f39d17e4348c60134",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed87__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed87__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__5__seed87__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__5__seed87__bcer-z": {
     "dataset": "cora",
@@ -5433,7 +5580,12 @@
       "DT_AUP": 0.9582643854317263,
       "Df_AUP": 0.9999423890158489,
       "J_AUP": 0.9791033872237875
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed87_ac68477e92.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed87/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "6f3ee9a6a97de1d8ebe11c5dd138ff3ea5374775fff6eb297be50f73d4840670",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed87__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed87__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_in__5__seed100__bcer-m": {
     "dataset": "cora",
@@ -5450,7 +5602,13 @@
       "DT_AUP": 0.961671475393941,
       "Df_AUP": 0.997860168358587,
       "J_AUP": 0.979765821876264
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed100_8d9d75ed68.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed100/bcer_m/checkpoints/selected_metadata.json",
+    "metadata_sha256": "9a1fa057f033b4272225bfd22a83e3e1a64411d994fdbd05f6d8258ba407ef8e",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed100__bcer-m/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed100__bcer-m/endpoints.pt",
+    "threshold": "checkpoints/cora__gcn__ed_in__5__seed100__bcer-m/margin_tau_q90.pt"
   },
   "cora__gcn__ed_in__5__seed100__bcer-z": {
     "dataset": "cora",
@@ -5467,7 +5625,12 @@
       "DT_AUP": 0.9578897008971373,
       "Df_AUP": 0.9999441800421681,
       "J_AUP": 0.9789169404696527
-    }
+    },
+    "original": "checkpoints/original/cora_gcn_seed100_8d9d75ed68.pt",
+    "metadata_source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed100/bcer_z/checkpoints/selected_metadata.json",
+    "metadata_sha256": "673ac32db13c6bc494ffdfb7cf055311f3e0870fbad95d655b1dc37e0125ded4",
+    "delta.pt": "checkpoints/cora__gcn__ed_in__5__seed100__bcer-z/delta.pt",
+    "endpoints.pt": "checkpoints/cora__gcn__ed_in__5__seed100__bcer-z/endpoints.pt"
   },
   "cora__gcn__ed_out__0.5__seed13__bcer-m": {
     "dataset": "cora",

@@ -3017,5 +3017,305 @@
   "data/prepared/wn18rr__rgcn__ed_in__2.5__seed42.pt": {
     "sha256": "a2954a8f31d1537d4f653111859557dae874264e61bb50d1d07670c1f852f765",
     "source": "BCER RGCN final 4800 prepare_cell: wn18rr__rgcn__ed_in__2.5__seed42"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-m/delta.pt": {
+    "sha256": "3305c89631d9b13a02d6066892fbecb7219964c93914df4aa373321dbcd4dc35",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed13/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-m/endpoints.pt": {
+    "sha256": "ae0bb43aba5502bc071d36517c2e026d0a89f5bf618f36588ca24c0f91e22851",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed13/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-m/margin_tau_q90.pt": {
+    "sha256": "58d59c4b67d296bd92bc05275b283d48864cb98b4a64f8a312225ea4f1b10b8b",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed13/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-z/delta.pt": {
+    "sha256": "35a3db7c17b67af1fa441112d8294a8116c6cfcd22fa6d7020c7faac088134f1",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed13/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed13__bcer-z/endpoints.pt": {
+    "sha256": "ae0bb43aba5502bc071d36517c2e026d0a89f5bf618f36588ca24c0f91e22851",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed13/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-m/delta.pt": {
+    "sha256": "5e7cfa6dc18616f35c923691a454a9e46e69de62f1e347aa44d12e6ccc07d459",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed21/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-m/endpoints.pt": {
+    "sha256": "872e011f58fa8254df152c22bc1b3e571613723458c8ff1302eb973dacd3f526",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed21/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-m/margin_tau_q90.pt": {
+    "sha256": "186b19be4c5b2e86fd9cf17e34ec595015f0033ea8b280291953e982fbff6cea",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed21/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-z/delta.pt": {
+    "sha256": "9c1bfad11d2c64dda6c8a2465f3ffdf098a5497dcba08836d019c0d0e1f0e488",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed21/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed21__bcer-z/endpoints.pt": {
+    "sha256": "872e011f58fa8254df152c22bc1b3e571613723458c8ff1302eb973dacd3f526",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed21/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-m/delta.pt": {
+    "sha256": "46e606b93d61c2e2e590e43f4add561fe58795ef96c6705ddd89294342810610",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed42/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-m/endpoints.pt": {
+    "sha256": "d04871d19e5e77b65805567fc0219d627230f76cb014602ebc1bd04dd87143eb",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed42/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-m/margin_tau_q90.pt": {
+    "sha256": "6eb0d78f81e8d5ffa379478dac2abbaf13834b852f93421a97672bf5c71e83c3",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed42/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-z/delta.pt": {
+    "sha256": "53a1e2b0c969a980ca8976d50577d51d0afab15c80fb3a6762f0b1b68578ba90",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed42/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed42__bcer-z/endpoints.pt": {
+    "sha256": "d04871d19e5e77b65805567fc0219d627230f76cb014602ebc1bd04dd87143eb",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed42/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-m/delta.pt": {
+    "sha256": "88df882d03bfa7a2b4517448166a7b27aee8a304ee68f27aaf12d10beb0bd87e",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed87/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-m/endpoints.pt": {
+    "sha256": "0d08e8694cc166754bba9d75c37212ffdbebf7cc526db561a09a363ae9b23b7e",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed87/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-m/margin_tau_q90.pt": {
+    "sha256": "489969f0d600bd53c0c383cee3d1bf1fae7180a1f043793abf453ae2362599e6",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed87/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-z/delta.pt": {
+    "sha256": "91491dd23971150887b5bb9be7da867b0f9cdbf7a856a72de64571b96e8a6fa0",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed87/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed87__bcer-z/endpoints.pt": {
+    "sha256": "0d08e8694cc166754bba9d75c37212ffdbebf7cc526db561a09a363ae9b23b7e",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed87/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-m/delta.pt": {
+    "sha256": "66651f212eb65e2abd1d2435f92b63bbdea3514226763b51b34f590726e6d123",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed100/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-m/endpoints.pt": {
+    "sha256": "c8f7bc11562610993b6008874050c2044ee785a1438e7d6998fcd7f156bab248",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed100/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-m/margin_tau_q90.pt": {
+    "sha256": "55689060332391271684aadb9eac244c1698a1f1e20c65b48a3527ed28dfa089",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed100/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-z/delta.pt": {
+    "sha256": "10105cc0c07fea8375969c78a0d525ba8bcb53006e4d259032859fb75ead59bf",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed100/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__0.5__seed100__bcer-z/endpoints.pt": {
+    "sha256": "c8f7bc11562610993b6008874050c2044ee785a1438e7d6998fcd7f156bab248",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_0p5/seed100/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-m/delta.pt": {
+    "sha256": "de01ac581e3a1ff39583e1beb44dcfb116b47248b9aa3cf6d87899b12709224d",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed13/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-m/endpoints.pt": {
+    "sha256": "8d2d95c7a6a110c7b824c56078e70a5ad5f74c81143a2665fb0a89c54fa4c675",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed13/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-m/margin_tau_q90.pt": {
+    "sha256": "7d47740f6189f85a7d66ed80f24752c9a42d41e71b42b13ba9f0d34f9568d0ab",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed13/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-z/delta.pt": {
+    "sha256": "3d06ba56dfe2060b910455b70165e0267a09a70ae3add7968af521b3576f1808",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed13/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed13__bcer-z/endpoints.pt": {
+    "sha256": "8d2d95c7a6a110c7b824c56078e70a5ad5f74c81143a2665fb0a89c54fa4c675",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed13/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-m/delta.pt": {
+    "sha256": "bc5498966fc616a273c215220274fcf642b45602bdc849e0a99455f170b60991",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed21/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-m/endpoints.pt": {
+    "sha256": "3c6e651324e160dcfe19d42ee29e5480180de765e690675cc163bae15b826726",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed21/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-m/margin_tau_q90.pt": {
+    "sha256": "186b19be4c5b2e86fd9cf17e34ec595015f0033ea8b280291953e982fbff6cea",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed21/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-z/delta.pt": {
+    "sha256": "f6711c511a178cb0a7fab484c77539636d0805e21e968c92b2812689a56d1889",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed21/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed21__bcer-z/endpoints.pt": {
+    "sha256": "3c6e651324e160dcfe19d42ee29e5480180de765e690675cc163bae15b826726",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed21/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-m/delta.pt": {
+    "sha256": "a4ba77777832fb738da3d82b1273334a5d443c82033cc780c2e0ff82c9e3d8b8",
+    "source": "isolated_experiments/bcer_phase2_trivial_objective_controls_cora_gcn_edin2p5_seed42/checkpoints/margin_selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-m/endpoints.pt": {
+    "sha256": "661a523ffb6798adf1cd5271920607b398a799171145be066c7550c45500e867",
+    "source": "isolated_experiments/bcer_phase2_trivial_objective_controls_cora_gcn_edin2p5_seed42/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-m/margin_tau_q90.pt": {
+    "sha256": "0455a8ec0515aaf0b994009f0102ce98b2100dac8f714ef2e84b87245745dcb9",
+    "source": "isolated_experiments/bcer_phase2_trivial_objective_controls_cora_gcn_edin2p5_seed42/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-z/delta.pt": {
+    "sha256": "c555641493203f5aeb673f4324681631b906ec59f9501d032a51431d9990ebcd",
+    "source": "isolated_experiments/bcer_phase2_trivial_objective_controls_cora_gcn_edin2p5_seed42/checkpoints/zero_selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed42__bcer-z/endpoints.pt": {
+    "sha256": "661a523ffb6798adf1cd5271920607b398a799171145be066c7550c45500e867",
+    "source": "isolated_experiments/bcer_phase2_trivial_objective_controls_cora_gcn_edin2p5_seed42/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-m/delta.pt": {
+    "sha256": "398715f20f8cea3bb4e9d57808cf9d00934e2bb9bbf4cfee4b888a820fa167c1",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed87/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-m/endpoints.pt": {
+    "sha256": "dcd982e2435fd2220a810f49f0902227cc2a3d1e47b08d91f1594d8455af336d",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed87/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-m/margin_tau_q90.pt": {
+    "sha256": "489969f0d600bd53c0c383cee3d1bf1fae7180a1f043793abf453ae2362599e6",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed87/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-z/delta.pt": {
+    "sha256": "1132498f1227ae5d8477a6c1a6c8180bf30007eb8f275ab30a9ad642c058e856",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed87/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed87__bcer-z/endpoints.pt": {
+    "sha256": "dcd982e2435fd2220a810f49f0902227cc2a3d1e47b08d91f1594d8455af336d",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed87/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-m/delta.pt": {
+    "sha256": "dde8800d16ec07a8255a7c6c07cb31773bf3eb217946ee39723dc685066157b3",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed100/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-m/endpoints.pt": {
+    "sha256": "67fb4a51f9bc3f9a0afb7aeb283c37515f6e9381f5f83f916524955463ba0040",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed100/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-m/margin_tau_q90.pt": {
+    "sha256": "c53c9ea93c7bb5bcbb95ee8b14fe4a2f538c2da5b000caa0d4c0dc5a6932c1bf",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed100/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-z/delta.pt": {
+    "sha256": "90690d7b1cbfc71eb1e09974e28f33fc7c69bfbc862491aeac4005fc4b0cce3d",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed100/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__2.5__seed100__bcer-z/endpoints.pt": {
+    "sha256": "67fb4a51f9bc3f9a0afb7aeb283c37515f6e9381f5f83f916524955463ba0040",
+    "source": "isolated_experiments/bcer_phase3a_five_seed_cora_gcn_edin2p5/runs/seed100/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed13__bcer-m/delta.pt": {
+    "sha256": "4b9f46b814ef95c46d0e325c5f4d019fa6ef083f49522f27330c078c2177a3b6",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed13/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed13__bcer-m/endpoints.pt": {
+    "sha256": "41f27100655510f562bc12e51cb4792664357afa262693988bd8423272e6abbb",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed13/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed13__bcer-m/margin_tau_q90.pt": {
+    "sha256": "58d59c4b67d296bd92bc05275b283d48864cb98b4a64f8a312225ea4f1b10b8b",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed13/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed13__bcer-z/delta.pt": {
+    "sha256": "ffefa290eac482d2b7b218377720f634eeb98fdf39a28971ae75d490f572cd1c",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed13/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed13__bcer-z/endpoints.pt": {
+    "sha256": "41f27100655510f562bc12e51cb4792664357afa262693988bd8423272e6abbb",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed13/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed21__bcer-m/delta.pt": {
+    "sha256": "aa8774fc19e595147b9b27ee0485c0851d76753798d40b51d21c7b8f9227adce",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed21/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed21__bcer-m/endpoints.pt": {
+    "sha256": "17291b73da7a1d8d128b2d32f03d7d39b1c0fb2e41b320eb68b734a633b9ca43",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed21/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed21__bcer-m/margin_tau_q90.pt": {
+    "sha256": "186b19be4c5b2e86fd9cf17e34ec595015f0033ea8b280291953e982fbff6cea",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed21/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed21__bcer-z/delta.pt": {
+    "sha256": "4732a3e709cb0733e347e0c57fd9187ed2e64469023755738e88d22729aeb008",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed21/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed21__bcer-z/endpoints.pt": {
+    "sha256": "17291b73da7a1d8d128b2d32f03d7d39b1c0fb2e41b320eb68b734a633b9ca43",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed21/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed42__bcer-m/delta.pt": {
+    "sha256": "20bfc7764c54f27921421c37337a50646eeae6c2d03af9ca5d48dab9c408561e",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed42/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed42__bcer-m/endpoints.pt": {
+    "sha256": "a95250c4c008aa5f978e65ca0558382a03fc1f3883fcf13acc2d9a3821500523",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed42/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed42__bcer-m/margin_tau_q90.pt": {
+    "sha256": "6eb0d78f81e8d5ffa379478dac2abbaf13834b852f93421a97672bf5c71e83c3",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed42/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed42__bcer-z/delta.pt": {
+    "sha256": "e9629959e8b04f440e77e71ad3dc24aa8ded41b2218b96b516a3728c267f2e15",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed42/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed42__bcer-z/endpoints.pt": {
+    "sha256": "a95250c4c008aa5f978e65ca0558382a03fc1f3883fcf13acc2d9a3821500523",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed42/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed87__bcer-m/delta.pt": {
+    "sha256": "2e3a9207ef43c5fcb3795c18f1e53153782ad08664d530b6efa837cab31e3193",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed87/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed87__bcer-m/endpoints.pt": {
+    "sha256": "29470c3ec1a8f8bf05e595585c604c5178b090fca45f8a152fbc88dba195e6d3",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed87/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed87__bcer-m/margin_tau_q90.pt": {
+    "sha256": "489969f0d600bd53c0c383cee3d1bf1fae7180a1f043793abf453ae2362599e6",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed87/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed87__bcer-z/delta.pt": {
+    "sha256": "06c2e23e48cac645b99dc002a027cbeef80ab768f15b6e243b790a8c3d1f7814",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed87/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed87__bcer-z/endpoints.pt": {
+    "sha256": "29470c3ec1a8f8bf05e595585c604c5178b090fca45f8a152fbc88dba195e6d3",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed87/bcer_z/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed100__bcer-m/delta.pt": {
+    "sha256": "a302e906e17df0ef8280dfe0c6a6cbfdcb0e28dac87cf0ca6342a98c98925c63",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed100/bcer_m/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed100__bcer-m/endpoints.pt": {
+    "sha256": "1c36af879ac2843bedc83f7f78ce4cc64db630bf22cacd888dbc5b8edfb5333b",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed100/bcer_m/artifacts/endpoint_index.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed100__bcer-m/margin_tau_q90.pt": {
+    "sha256": "55689060332391271684aadb9eac244c1698a1f1e20c65b48a3527ed28dfa089",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed100/bcer_m/artifacts/margin_tau_q90.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed100__bcer-z/delta.pt": {
+    "sha256": "14e64279d830cd6b296e1d44e29126d2c3407455c1be67b8d7f3369d27341073",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed100/bcer_z/checkpoints/selected_delta.pt"
+  },
+  "checkpoints/cora__gcn__ed_in__5__seed100__bcer-z/endpoints.pt": {
+    "sha256": "1c36af879ac2843bedc83f7f78ce4cc64db630bf22cacd888dbc5b8edfb5333b",
+    "source": "isolated_experiments/bcer_phase3b_ratio_stress_cora_gcn_edin/runs/ratio_5p0/seed100/bcer_z/artifacts/endpoint_index.pt"
   }
 }
